@@ -27,8 +27,8 @@ jobs:
           TWITCH_CLIENT_ID: ${{ secrets.TWITCH_CLIENT_ID }}
           TWITCH_CLIENT_SECRET: ${{ secrets.TWITCH_CLIENT_SECRET }}
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
-          LIVE_PING_ROLE_ID: ${{ vars.LIVE_PING_ROLE_ID }}
-          FEED_PING_ROLE_ID: ${{ vars.FEED_PING_ROLE_ID }}
+          LIVE_PING_ROLE_ID: ${{ secrets.LIVE_PING_ROLE_ID || vars.LIVE_PING_ROLE_ID }}
+          FEED_PING_ROLE_ID: ${{ secrets.FEED_PING_ROLE_ID || vars.FEED_PING_ROLE_ID }}
 
       # Runs even if the check failed, so already-posted alerts aren't posted twice.
       - name: Save state
