@@ -1,0 +1,7 @@
+# Webhook URLs and API keys: never commit
+.alerts.env
+.env
+*.env
+
+__pycache__/
+*.pyc
