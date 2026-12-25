@@ -1,12 +1,18 @@
 {
   "twitch": {
-    "live": true,
+    "live": false,
+    "offline_since": 1798213101,
     "stream_id": "316819507437"
   },
   "youtube": {
     "channel_id": "UCcwSQEkcd-XL7u0ud2tz0Cw",
     "channel_spec": "@dynamic-0-1",
     "seen": [
+      "CZ_zLvQSF6I",
+      "-i8YwSwXDFw",
+      "HuQEZ-mugd4",
+      "2g0L2H0hO2M",
+      "f1vjjdg9G7Q",
       "FAmOksWWzrY",
       "4R08mm_hLL8",
       "NvyKQjp6KzU",
