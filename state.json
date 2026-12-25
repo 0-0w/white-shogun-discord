@@ -1,9 +1,15 @@
 {
-  "twitch": {},
+  "twitch": {
+    "live": true,
+    "stream_id": "316819507437"
+  },
   "youtube": {
     "channel_id": "UCcwSQEkcd-XL7u0ud2tz0Cw",
     "channel_spec": "@dynamic-0-1",
     "seen": [
+      "FAmOksWWzrY",
+      "4R08mm_hLL8",
+      "NvyKQjp6KzU",
       "LnmT1b8-ggY",
       "_0WCI0mrvGU",
       "9xI9Zr1w3z0",
