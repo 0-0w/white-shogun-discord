@@ -1,15 +1,17 @@
 {
-  "failures": {
-    "youtube": 1
-  },
   "twitch": {
     "live": true,
-    "stream_id": "316778395884"
+    "stream_id": "316787205995"
   },
   "youtube": {
     "channel_id": "UCcwSQEkcd-XL7u0ud2tz0Cw",
     "channel_spec": "@dynamic-0-1",
     "seen": [
+      "H5sis921hMg",
+      "i_Nz8YSEqxg",
+      "nhtLsGEJQFc",
+      "3rlxQN5BOU0",
+      "ioCk2m-bvy0",
       "CZ_zLvQSF6I",
       "-i8YwSwXDFw",
       "HuQEZ-mugd4",
