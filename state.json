@@ -1,8 +1,10 @@
 {
+  "failures": {
+    "youtube": 1
+  },
   "twitch": {
-    "live": false,
-    "offline_since": 1798213101,
-    "stream_id": "316819507437"
+    "live": true,
+    "stream_id": "316778395884"
   },
   "youtube": {
     "channel_id": "UCcwSQEkcd-XL7u0ud2tz0Cw",
