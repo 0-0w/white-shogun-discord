@@ -1,7 +1,4 @@
 {
-  "failures": {
-    "youtube": 1
-  },
   "twitch": {
     "live": false,
     "offline_since": 1798311001,
