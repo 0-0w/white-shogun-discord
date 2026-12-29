@@ -1,7 +1,4 @@
 {
-  "failures": {
-    "youtube": 1
-  },
   "twitch": {
     "live": false,
     "offline_since": 1798311001,
@@ -11,6 +8,9 @@
     "channel_id": "UCcwSQEkcd-XL7u0ud2tz0Cw",
     "channel_spec": "@dynamic-0-1",
     "seen": [
+      "PFbzYNAC2tg",
+      "Wd8MzxP50xI",
+      "pTVxb1U6QHM",
       "9Moqr2dWbOU",
       "AEIF4fHJPhM",
       "GcgY8yY8q1g",
